@@ -56,6 +56,24 @@ checkpoints/posformer_baseline/best.ckpt
 4. Run baseline eval for CROHME 2014/2016/2019.
 5. Train one improvement at a time and log results to W&B.
 
+Detailed commands:
+
+```text
+docs/TRAINING_QUICKSTART.md
+```
+
+Architecture notebook:
+
+```text
+notebooks/model_architectures.ipynb
+```
+
+Copied baseline source:
+
+```text
+third_party/PosFormer
+```
+
 ## Planned Runs
 
 ```text

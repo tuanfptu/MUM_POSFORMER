@@ -1,0 +1,38 @@
+experiment:
+  name: 05_full_mum_posformer
+  project: mum-posformer
+  seed: 42
+
+data:
+  root: data/CROHME
+  train_split: train
+  eval_splits:
+    - "2014"
+    - "2016"
+    - "2019"
+
+model:
+  name: mum_posformer
+  init_checkpoint: checkpoints/posformer_baseline/best.ckpt
+
+train:
+  epochs: 100
+  batch_size: 8
+  learning_rate: 0.0001
+  mask_ratio: 0.15
+  lambda_latex: 1.0
+  lambda_mask: 0.2
+  lambda_count: 0.2
+  lambda_tree: 0.2
+  error_weighting:
+    enabled: true
+    previous_predictions: runs/mum-posformer/00_baseline_posformer/predictions
+    min_weight: 1.0
+    max_weight: 2.0
+  output_dir: runs/mum-posformer/05_full_mum_posformer
+
+wandb:
+  enabled: true
+  entity: hatuan31102002-fpt-university
+  project: mum-posformer
+  run_name: 05_full_mum_posformer
