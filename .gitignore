@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Secrets
+wandb_key.txt
+*.key
+*.pem
+.netrc
+
+# Large artifacts
+data/*
+checkpoints/*
+runs/*
+outputs/*
+results/*
+wandb/
+lightning_logs/
+
+# Keep directory docs/placeholders
+!data/README.md
+!checkpoints/README.md
+!runs/README.md
+!outputs/README.md
+!results/README.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

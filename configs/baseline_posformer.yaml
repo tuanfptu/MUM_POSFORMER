@@ -1,0 +1,31 @@
+experiment:
+  name: 00_baseline_posformer
+  project: mum-posformer
+  seed: 42
+
+data:
+  root: data/CROHME
+  train_split: train
+  eval_splits:
+    - "2014"
+    - "2016"
+    - "2019"
+
+model:
+  name: posformer
+  checkpoint: checkpoints/posformer_baseline/best.ckpt
+
+eval:
+  batch_size: 1
+  metrics:
+    - exprate
+    - leq1
+    - leq2
+    - leq3
+  output_dir: runs/mum-posformer/00_baseline_posformer
+
+wandb:
+  enabled: true
+  entity: hatuan31102002-fpt-university
+  project: mum-posformer
+  run_name: 00_baseline_posformer

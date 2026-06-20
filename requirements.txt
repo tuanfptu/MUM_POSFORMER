@@ -1,0 +1,11 @@
+numpy
+pandas
+pyyaml
+tqdm
+pillow
+opencv-python
+einops
+scikit-learn
+wandb
+pytorch-lightning==1.4.9
+torchmetrics==0.6.0
