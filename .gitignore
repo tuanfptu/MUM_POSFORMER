@@ -22,6 +22,7 @@ checkpoints/*
 runs/*
 outputs/*
 results/*
+packages/*
 wandb/
 lightning_logs/
 
@@ -31,6 +32,7 @@ lightning_logs/
 !runs/README.md
 !outputs/README.md
 !results/README.md
+!packages/README.md
 
 # OS / editor
 .DS_Store

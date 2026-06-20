@@ -19,7 +19,10 @@ train:
   epochs: 100
   batch_size: 8
   learning_rate: 0.0001
+  mask_ratio: 0.15
   lambda_latex: 1.0
+  lambda_mask: 0.2
+  lambda_count: 0.2
   lambda_tree: 0.2
   output_dir: runs/mum-posformer/03_tree_aux
 

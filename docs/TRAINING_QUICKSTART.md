@@ -35,6 +35,30 @@ data/CROHME/2019
 checkpoints/posformer_baseline/best.ckpt
 ```
 
+On the local Windows machine, you can package them into one zip:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/package_gpu_bundle.ps1
+```
+
+Or directly with Python:
+
+```bash
+python scripts/package_gpu_bundle.py
+```
+
+This creates:
+
+```text
+packages/crohme_gpu_bundle.zip
+```
+
+Upload this zip to the GPU machine, then extract it inside the repo root:
+
+```bash
+unzip crohme_gpu_bundle.zip -d .
+```
+
 Then verify:
 
 ```bash
